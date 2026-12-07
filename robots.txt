@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://underconnor.github.io/dynamic-continent/sitemap.xml
